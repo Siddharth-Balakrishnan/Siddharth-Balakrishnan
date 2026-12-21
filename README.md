@@ -1,72 +1,63 @@
-<h1 align="center">Hi, I'm Siddharth</h1>
-<h3 align="center">If it can be built, I’ll probably try building it before sleeping.</h3> 
+<div align="center">
 
-<p align="center">
-  <a href="https://siddharthb.dev" target="_blank"><b>Visit My Portfolio → siddharthb.dev</b></a>
-</p>
+![Siddharth // Dev Console, with a lit server rack and pixel penguin](assets/header.svg)
 
----
+</div>
 
-## About Me
-Building backend systems that stay reliable, predictable, and slightly more organized than the workspace they originate from has become a personal specialty.  
-Most days revolve around **Java, Spring Boot, Docker, CI/CD**, with the occasional Unity prototype thrown in as a reminder that physics has strict opinions.  
+### `$ whoami`
 
-Clean architectures, faster deployment pipelines, and systems that run smoothly enough to look intentional — that’s the goal on a good day.
+**Siddharth Balakrishnan**<br>
+Computer Science and Engineering undergraduate student who enjoys building backend systems, managing infrastructure, exploring AI and creating interactive 3D experiences.
+
+> *I build things, break things, and figure out why.*
 
 ---
 
-## What I Work With
+![Decorative terminal service statuses: backend and devops active, AI experiments running, sleep degraded](assets/system-status.svg)
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45" height="45" alt="Spring Boot"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50" alt="Docker"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="45" height="45" alt="CI/CD"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="45" height="45" alt="Windows"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="50" height="50" alt="Cloud"/> &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="45" height="45" alt="Unity"/>
-</p>
+*These are playful console statuses, not live service monitoring.*
 
-<p align="center">
-  <img src="https://media.giphy.com/media/QHE5gWI0QjqF2/giphy.gif" width="220" />
-</p>
+**Connect:** [LinkedIn](https://linkedin.com/in/siddharthb-dev) · [Email](mailto:siddharthbalad@gmail.com) · [GitHub](https://github.com/Siddharth-Balakrishnan)
 
 ---
 
-<p align="center">
-<a href="https://app.daily.dev/s_b_yrrah"><img src="https://api.daily.dev/devcards/v2/dlXlx0D2zKKCldhcyxRCG.png?type=wide&r=fpg" width="652" alt="Siddharth Balakrishnan's Dev Card"/></a>
-  </a>
-</p>
+### `$ ls ~/projects`
+
+`sightline/` — 3D stadium visibility and sponsorship analytics<br>
+[`deshran/`](https://deshran.tech) — AI-powered sports talent assessment<br>
+[`signlearn/`](https://github.com/Siddharth-Balakrishnan/sign_learn_prototype) — Real-time sign language recognition<br>
+`vectr/` — Game-based entrepreneurship learning<br>
+`cai-server/` — Research server and infrastructure experiments<br>
+`vr-level-one/` — VR onboarding environment to assess motion sickness and discomfort<br>
+`extroverse/` — Immersive zoo of dinosaurs and endangered species
 
 ---
 
-## Featured Projects
+### `$ cat /etc/toolchain`
 
-- **[DeshRan – AI-Powered Sports Talent Assessment](https://deshran.tech)**  
-  System Design • DevOps • Backend Architecture
+**Backend & AI**<br>
+<img src="assets/logos/java.svg" width="16" height="16" alt="" />&nbsp;Java · <img src="assets/logos/spring.svg" width="16" height="16" alt="" />&nbsp;Spring Boot · <img src="assets/logos/python.svg" width="16" height="16" alt="" />&nbsp;Python · <img src="assets/logos/fastapi.svg" width="16" height="16" alt="" />&nbsp;FastAPI · <img src="assets/logos/postgresql.svg" width="16" height="16" alt="" />&nbsp;PostgreSQL · <img src="assets/logos/oracle.svg" width="16" height="16" alt="" />&nbsp;Oracle · <img src="assets/logos/ollama.svg" width="16" height="16" alt="" />&nbsp;Ollama · ONNX Runtime
 
-- **[Qivora – AI-First Financial Assistant](https://qivora.fit)**  
-  Backend Engineering • ZKP Workflows • Multi-Agent Systems
+**Infrastructure**<br>
+<img src="assets/logos/linux.svg" width="16" height="16" alt="" />&nbsp;Linux · <img src="assets/logos/docker.svg" width="16" height="16" alt="" />&nbsp;Docker · <img src="assets/logos/nginx.svg" width="16" height="16" alt="" />&nbsp;Nginx · <img src="assets/logos/githubactions.svg" width="16" height="16" alt="" />&nbsp;GitHub Actions · <img src="assets/logos/gitlab.svg" width="16" height="16" alt="" />&nbsp;GitLab · <img src="assets/logos/prometheus.svg" width="16" height="16" alt="" />&nbsp;Prometheus · <img src="assets/logos/grafana.svg" width="16" height="16" alt="" />&nbsp;Grafana
 
-- **[Aroviq – Retail EPDS Automation Platform](https://aroviq.shop)**  
-  System Architecture • Spring Boot • AI Integrations
-
-- **[SignLearn – Realtime Sign Language Detection](https://github.com/Siddharth-Balakrishnan/sign_learn_prototype_git)**  
-  Fullstack Development • AI/ONNX Runtime • Mobile Optimization
-
-
-(See portfolio for full case studies.)
+**Graphics & App Development**<br>
+<img src="assets/logos/unity.svg" width="16" height="16" alt="" />&nbsp;Unity · <img src="assets/logos/blender.svg" width="16" height="16" alt="" />&nbsp;Blender · <img src="assets/logos/threejs.svg" width="16" height="16" alt="" />&nbsp;Three.js · <img src="assets/logos/flutter.svg" width="16" height="16" alt="" />&nbsp;Flutter
 
 ---
 
-## Contact
-**LinkedIn:** https://www.linkedin.com/in/siddharthb-dev  
-**GitHub:** https://github.com/Siddharth-Balakrishnan  
-**Email:** siddharthbalad@gmail.com  
+![GitHub statistics dashboard with verified public repository, follower, star, contribution, pull request, active day and streak counts, plus date range and synchronization time](assets/generated/stats.svg)
+
+*Repository, follower and star counts are a sync-time snapshot. Activity metrics cover the 365 UTC dates printed in the dashboard. Owned stars exclude forks.*
 
 ---
 
-<p align="center"><i>Keeping servers alive longer than a long-running tmux session.</i></p>
+![Contribution server rack: each weekly rack has one unit for each actual day, with five LED activity levels, month labels and totals](assets/generated/contribution-rack.svg)
 
+*Racks run left to right, then top to bottom. Daily dates and counts are embedded in the SVG; the legend and totals remain visible without hover.*
+
+---
+
+![Isometric pixel-art CAI server room with Tux connecting an Ethernet cable to detailed server racks](assets/server-room.svg)
+
+![Terminal footer: sudo systemctl start sleep. Job queued, ETA unknown](assets/footer.svg)

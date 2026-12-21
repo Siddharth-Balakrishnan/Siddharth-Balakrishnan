@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" role="img"><style><![CDATA[
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;fill:#E9E5D9}
+.prompt{fill:#70EF9B;font-weight:700} .muted{fill:#84998A} .amber{fill:#ECC45D}
+.cursor{animation:blink 1.15s steps(1,end) infinite} .led{animation:pulse 3s ease-in-out infinite} .led2{animation:pulse 3.7s ease-in-out 1s infinite} .packet{animation:packet 4s linear infinite}
+@keyframes blink{50%{opacity:0}} @keyframes pulse{50%{opacity:.35}} @keyframes packet{0%,80%,100%{opacity:0} 10%,30%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.cursor,.led,.led2,.packet{animation:none!important}}
+]]></style><rect width="900" height="120" fill="#080F0B"/><rect x="2" y="2" width="896" height="116" rx="12" fill="none" stroke="#70EF9B" stroke-width="2"/><text x="32" y="52" font-size="27" class="prompt" >$ sudo systemctl start sleep</text><text x="33" y="92" font-size="22" class="" >|  Job queued. ETA unknown.</text><rect x="704" y="32" width="142" height="60" fill="#111B15" stroke="#315D40"/><text x="722" y="70" font-size="30" class="amber" >zzz</text></svg>
