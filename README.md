@@ -1,63 +1,40 @@
-<div align="center">
+![Siddharth Dev Console header with pixel-art Tux on a server cabinet](assets/header.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/whoami.svg"><img src="assets/readme/whoami.svg" alt="Whoami: Siddharth Balakrishnan, a Computer Science and Engineering undergraduate who enjoys backend systems, infrastructure, AI and interactive 3D experiences; I build things, break things, and figure out why"></picture>
+![Decorative system statuses: backend and devops active, AI experiments running, sleep degraded; these are not live monitoring](assets/system-status.svg)
 
-![Siddharth // Dev Console, with a lit server rack and pixel penguin](assets/header.svg)
+<p align="center"><a href="https://linkedin.com/in/siddharthb-dev"><img src="assets/readme/contact-linkedin.svg" width="108" alt="LinkedIn contact"></a> <a href="mailto:siddharthbalad@gmail.com"><img src="assets/readme/contact-email.svg" width="86" alt="Email contact"></a> <a href="https://github.com/Siddharth-Balakrishnan"><img src="assets/readme/contact-github.svg" width="96" alt="GitHub contact"></a></p>
 
-</div>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/projects-heading.svg"><img src="assets/readme/projects-heading.svg" alt="Project directory heading"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-sightline.svg"><img src="assets/readme/project-sightline.svg" alt="sightline: 3D stadium visibility and sponsorship analytics"></picture>
+[<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-deshran.svg"><img src="assets/readme/project-deshran.svg" alt="deshran: AI-powered sports talent assessment"></picture>](https://deshran.tech)
+[<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-signlearn.svg"><img src="assets/readme/project-signlearn.svg" alt="signlearn: Real-time sign language recognition"></picture>](https://github.com/Siddharth-Balakrishnan/sign_learn_prototype)
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-vectr.svg"><img src="assets/readme/project-vectr.svg" alt="vectr: Game-based entrepreneurship learning"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-cai-server.svg"><img src="assets/readme/project-cai-server.svg" alt="cai-server: Research server and infrastructure experiments"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-vr-level-one.svg"><img src="assets/readme/project-vr-level-one.svg" alt="vr-level-one: VR onboarding environment to assess motion sickness and discomfort"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/project-extroverse.svg"><img src="assets/readme/project-extroverse.svg" alt="extroverse: Immersive zoo of dinosaurs and endangered species"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/mobile/toolchain.svg"><img src="assets/readme/toolchain.svg" alt="Toolchain: Backend and AI, Infrastructure, Graphics and App Development"></picture>
+![Live GitHub statistics dashboard showing public repositories, followers, owned non-fork stars, contributions, pull requests, active days, streaks, period and sync time](assets/generated/stats.svg)
+![Contribution server rack showing 365 actual days by week, five activity levels, month labels, totals and legend](assets/generated/contribution-rack.svg)
+![Isometric pixel-art CAI server room with Tux connecting an Ethernet cable to detailed server racks; Uptime is a feature, backups are a lifestyle](assets/server-room.svg)
+![Terminal footer: sudo systemctl start sleep; Job queued, ETA unknown](assets/footer.svg)
 
-### `$ whoami`
+<details>
+<summary>Plain-text profile, project descriptions, links and metric definitions</summary>
 
-**Siddharth Balakrishnan**<br>
-Computer Science and Engineering undergraduate student who enjoys building backend systems, managing infrastructure, exploring AI and creating interactive 3D experiences.
+**Siddharth Balakrishnan** — Computer Science and Engineering undergraduate student who enjoys building backend systems, managing infrastructure, exploring AI and creating interactive 3D experiences.
 
-> *I build things, break things, and figure out why.*
+*I build things, break things, and figure out why.*
 
----
+The displayed service statuses are decorative, not live monitoring: backend and devops are shown as active, AI experiments as running, and sleep as degraded.
 
-![Decorative terminal service statuses: backend and devops active, AI experiments running, sleep degraded](assets/system-status.svg)
+**Contact:** [LinkedIn](https://linkedin.com/in/siddharthb-dev) · [Email](mailto:siddharthbalad@gmail.com) · [GitHub](https://github.com/Siddharth-Balakrishnan)
 
-*These are playful console statuses, not live service monitoring.*
+**Projects:** sightline — 3D stadium visibility and sponsorship analytics; [deshran](https://deshran.tech) — AI-powered sports talent assessment; [signlearn](https://github.com/Siddharth-Balakrishnan/sign_learn_prototype) — Real-time sign language recognition; vectr — Game-based entrepreneurship learning; cai-server — Research server and infrastructure experiments; vr-level-one — VR onboarding environment to assess motion sickness and discomfort; extroverse — Immersive zoo of dinosaurs and endangered species.
 
-**Connect:** [LinkedIn](https://linkedin.com/in/siddharthb-dev) · [Email](mailto:siddharthbalad@gmail.com) · [GitHub](https://github.com/Siddharth-Balakrishnan)
+**Toolchain:** Backend & AI — Java, Spring Boot, Python, FastAPI, PostgreSQL, Oracle, Ollama, ONNX Runtime. Infrastructure — Linux, Docker, Nginx, GitHub Actions, GitLab, Prometheus, Grafana. Graphics & App Development — Unity, Blender, Three.js, Flutter.
 
----
+The statistics panel is a sync-time snapshot for repositories, followers and owned public non-fork stars. Contribution counts, pull request contributions, active days and streaks cover the 365 UTC dates displayed in the panel. The rack shows those actual calendar days in weekly groups; its five LED levels represent idle, low, moderate, high and very high activity. The current values and last published sync time are printed in the statistics asset above. Exact daily dates and counts are in the rack SVG's title elements. The [GitHub contribution activity](https://github.com/Siddharth-Balakrishnan?tab=overview#user-activity-overview) provides a native text and graph view.
 
-### `$ ls ~/projects`
+The CAI server illustration is decorative. Uptime is a feature. Backups are a lifestyle. The footer reads: `$ sudo systemctl start sleep` — Job queued. ETA unknown.
 
-`sightline/` — 3D stadium visibility and sponsorship analytics<br>
-[`deshran/`](https://deshran.tech) — AI-powered sports talent assessment<br>
-[`signlearn/`](https://github.com/Siddharth-Balakrishnan/sign_learn_prototype) — Real-time sign language recognition<br>
-`vectr/` — Game-based entrepreneurship learning<br>
-`cai-server/` — Research server and infrastructure experiments<br>
-`vr-level-one/` — VR onboarding environment to assess motion sickness and discomfort<br>
-`extroverse/` — Immersive zoo of dinosaurs and endangered species
-
----
-
-### `$ cat /etc/toolchain`
-
-**Backend & AI**<br>
-<img src="assets/logos/java.svg" width="16" height="16" alt="" />&nbsp;Java · <img src="assets/logos/spring.svg" width="16" height="16" alt="" />&nbsp;Spring Boot · <img src="assets/logos/python.svg" width="16" height="16" alt="" />&nbsp;Python · <img src="assets/logos/fastapi.svg" width="16" height="16" alt="" />&nbsp;FastAPI · <img src="assets/logos/postgresql.svg" width="16" height="16" alt="" />&nbsp;PostgreSQL · <img src="assets/logos/oracle.svg" width="16" height="16" alt="" />&nbsp;Oracle · <img src="assets/logos/ollama.svg" width="16" height="16" alt="" />&nbsp;Ollama · ONNX Runtime
-
-**Infrastructure**<br>
-<img src="assets/logos/linux.svg" width="16" height="16" alt="" />&nbsp;Linux · <img src="assets/logos/docker.svg" width="16" height="16" alt="" />&nbsp;Docker · <img src="assets/logos/nginx.svg" width="16" height="16" alt="" />&nbsp;Nginx · <img src="assets/logos/githubactions.svg" width="16" height="16" alt="" />&nbsp;GitHub Actions · <img src="assets/logos/gitlab.svg" width="16" height="16" alt="" />&nbsp;GitLab · <img src="assets/logos/prometheus.svg" width="16" height="16" alt="" />&nbsp;Prometheus · <img src="assets/logos/grafana.svg" width="16" height="16" alt="" />&nbsp;Grafana
-
-**Graphics & App Development**<br>
-<img src="assets/logos/unity.svg" width="16" height="16" alt="" />&nbsp;Unity · <img src="assets/logos/blender.svg" width="16" height="16" alt="" />&nbsp;Blender · <img src="assets/logos/threejs.svg" width="16" height="16" alt="" />&nbsp;Three.js · <img src="assets/logos/flutter.svg" width="16" height="16" alt="" />&nbsp;Flutter
-
----
-
-![GitHub statistics dashboard with verified public repository, follower, star, contribution, pull request, active day and streak counts, plus date range and synchronization time](assets/generated/stats.svg)
-
-*Repository, follower and star counts are a sync-time snapshot. Activity metrics cover the 365 UTC dates printed in the dashboard. Owned stars exclude forks.*
-
----
-
-![Contribution server rack: each weekly rack has one unit for each actual day, with five LED activity levels, month labels and totals](assets/generated/contribution-rack.svg)
-
-*Racks run left to right, then top to bottom. Daily dates and counts are embedded in the SVG; the legend and totals remain visible without hover.*
-
----
-
-![Isometric pixel-art CAI server room with Tux connecting an Ethernet cable to detailed server racks](assets/server-room.svg)
-
-![Terminal footer: sudo systemctl start sleep. Job queued, ETA unknown](assets/footer.svg)
+</details>

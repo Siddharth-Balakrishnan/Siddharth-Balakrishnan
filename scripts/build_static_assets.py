@@ -36,7 +36,8 @@ b=txt(30,43,'$ systemctl --user status siddharth',25,'prompt')
 for i,(name,state,color) in enumerate([('backend.service','active',GREEN),('devops.service','active',GREEN),('ai-experiments','running',GREEN),('sleep.service','degraded',AMBER)]):
  y=82+i*38
  b+=f'<circle cx="49" cy="{y-6}" r="7" fill="{color}" class="{"led2" if i%2 else "led"}"/>'+txt(73,y,name,20)+txt(390,y,state,20,'amber' if i==3 else 'prompt')
-svg('system-status.svg',900,227,b)
+b+=txt(30,230,'Decorative service states — no live monitoring.',16,'muted')
+svg('system-status.svg',900,250,b)
 
 # Isometric room artwork, embedded locally with animated overlay LEDs.
 room_png=base64.b64encode((OUT/'art'/'server-room.png').read_bytes()).decode()
